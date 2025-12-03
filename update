@@ -1,0 +1,10 @@
+{
+  "tag_name": "v1.0.2",
+  "body": "更新内容说明",
+  "assets": [
+    {
+      "name": "app-release.apk",
+      "browser_download_url": "https://your-server.com/app.apk"
+    }
+  ]
+}
